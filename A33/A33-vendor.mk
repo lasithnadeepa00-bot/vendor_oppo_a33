@@ -175,7 +175,6 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_ov5648_15035.so:system/vendor/lib/libmmcamera_ov5648_15035.so \
     vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_ov5648_15037.so:system/vendor/lib/libmmcamera_ov5648_15037.so \
     vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_ov8858_15011.so:system/vendor/lib/libmmcamera_ov8858_15011.so \
-    vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_ov8858_15399.so:system/vendor/lib/libmmcamera_ov8858_15085.so \
     vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_ov8858_15085.so:system/vendor/lib/libmmcamera_ov8858_15085.so \
     vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_pdafcamif.so:system/vendor/lib/libmmcamera_pdafcamif.so \
     vendor/oppo/A33/proprietary/vendor/lib/libmmcamera_s5k3h7_15399.so:system/vendor/lib/libmmcamera_s5k3h7_15399.so \
